@@ -6152,4 +6152,5 @@ The PROPRIETOR, his head bandaged, is confronted by Jack.
 	 I'm not disclosed to bespeak any such
 	 information to you, nor would I, even
 	 if I had said information you want,
+	 at this juncture be able.
 </pre>
