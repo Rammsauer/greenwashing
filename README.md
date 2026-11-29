@@ -6158,4 +6158,6 @@ Jack looks around, incredibly frustrated.
 
 				 JACK
 	  You are a moron.
+
+				 BANDAGED PROPRIETOR
 </pre>
