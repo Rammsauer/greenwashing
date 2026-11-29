@@ -6153,4 +6153,6 @@ The PROPRIETOR, his head bandaged, is confronted by Jack.
 	 information to you, nor would I, even
 	 if I had said information you want,
 	 at this juncture be able.
+
+Jack looks around, incredibly frustrated.
 </pre>
