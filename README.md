@@ -6160,4 +6160,5 @@ Jack looks around, incredibly frustrated.
 	  You are a moron.
 
 				 BANDAGED PROPRIETOR
+	  I'm afraid I have to insist you leave.
 </pre>
