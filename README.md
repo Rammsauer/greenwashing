@@ -6157,4 +6157,5 @@ The PROPRIETOR, his head bandaged, is confronted by Jack.
 Jack looks around, incredibly frustrated.
 
 				 JACK
+	  You are a moron.
 </pre>
