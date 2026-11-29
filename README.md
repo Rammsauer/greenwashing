@@ -6155,4 +6155,6 @@ The PROPRIETOR, his head bandaged, is confronted by Jack.
 	 at this juncture be able.
 
 Jack looks around, incredibly frustrated.
+
+				 JACK
 </pre>
