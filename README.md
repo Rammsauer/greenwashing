@@ -6167,4 +6167,6 @@ Jack gives up, shoves his way out the door.
 INT. CITY BUS - DAY
 
 Jack sits on the bus, looking out the window.  The bus stops.
+
+				 JACK (V.O.)
 </pre>
