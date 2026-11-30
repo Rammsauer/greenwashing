@@ -6169,4 +6169,5 @@ INT. CITY BUS - DAY
 Jack sits on the bus, looking out the window.  The bus stops.
 
 				 JACK (V.O.)
+	 Under and behind and inside
 </pre>
