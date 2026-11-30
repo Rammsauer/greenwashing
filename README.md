@@ -6165,4 +6165,6 @@ Jack looks around, incredibly frustrated.
 Jack gives up, shoves his way out the door.
 
 INT. CITY BUS - DAY
+
+Jack sits on the bus, looking out the window.  The bus stops.
 </pre>
