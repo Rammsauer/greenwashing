@@ -6161,4 +6161,6 @@ Jack looks around, incredibly frustrated.
 
 				 BANDAGED PROPRIETOR
 	  I'm afraid I have to insist you leave.
+
+Jack gives up, shoves his way out the door.
 </pre>
