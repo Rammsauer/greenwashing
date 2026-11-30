@@ -6163,4 +6163,6 @@ Jack looks around, incredibly frustrated.
 	  I'm afraid I have to insist you leave.
 
 Jack gives up, shoves his way out the door.
+
+INT. CITY BUS - DAY
 </pre>
