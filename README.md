@@ -6171,4 +6171,5 @@ Jack sits on the bus, looking out the window.  The bus stops.
 				 JACK (V.O.)
 	 Under and behind and inside
 	 everything I took for granted,
+	 something horrible had been growing.
 </pre>
