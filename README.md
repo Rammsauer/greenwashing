@@ -6175,4 +6175,6 @@ Jack sits on the bus, looking out the window.  The bus stops.
 
 OUT THE WINDOW, a CONSTRUCTION WORKER with a BROKEN NOSE
 works a jackhammer.  He stops, wipes his brow.
+
+INT. SPORTS BAR - DAY
 </pre>
