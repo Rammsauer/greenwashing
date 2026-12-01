@@ -6172,4 +6172,6 @@ Jack sits on the bus, looking out the window.  The bus stops.
 	 Under and behind and inside
 	 everything I took for granted,
 	 something horrible had been growing.
+
+OUT THE WINDOW, a CONSTRUCTION WORKER with a BROKEN NOSE
 </pre>
