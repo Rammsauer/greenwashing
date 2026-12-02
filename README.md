@@ -6179,4 +6179,6 @@ works a jackhammer.  He stops, wipes his brow.
 INT. SPORTS BAR - DAY
 
 TVs show football.  Jack is seated with TWO BRUISED PATRONS.
+
+				 BRUISED PATRON #1
 </pre>
