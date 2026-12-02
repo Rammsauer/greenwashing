@@ -6182,4 +6182,5 @@ TVs show football.  Jack is seated with TWO BRUISED PATRONS.
 
 				 BRUISED PATRON #1
 	 No one's ever seen him.  No one knows
+	 what he looks like.
 </pre>
