@@ -6189,4 +6189,5 @@ TVs show football.  Jack is seated with TWO BRUISED PATRONS.
 	 every three years.
 
 				 JACK
+	 That's the stupidest thing I've ever
 </pre>
