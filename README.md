@@ -6193,4 +6193,5 @@ TVs show football.  Jack is seated with TWO BRUISED PATRONS.
 	 heard.
 
 				 BRUISED PATRON #1
+	 Is it true about fight club in Miami?
 </pre>
