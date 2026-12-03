@@ -6190,4 +6190,5 @@ TVs show football.  Jack is seated with TWO BRUISED PATRONS.
 
 				 JACK
 	 That's the stupidest thing I've ever
+	 heard.
 </pre>
