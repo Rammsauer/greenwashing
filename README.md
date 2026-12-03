@@ -6187,4 +6187,6 @@ TVs show football.  Jack is seated with TWO BRUISED PATRONS.
 				 BRUISED PATRON #2
 	 He has facial reconstructive surgery
 	 every three years.
+
+				 JACK
 </pre>
