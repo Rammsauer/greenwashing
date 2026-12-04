@@ -6199,4 +6199,5 @@ TVs show football.  Jack is seated with TWO BRUISED PATRONS.
 	 Is Mr. Durden building an army?
 
 				 JACK (V.O.)
+	 Am I asleep... ?
 </pre>
