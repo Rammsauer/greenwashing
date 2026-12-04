@@ -6200,4 +6200,6 @@ TVs show football.  Jack is seated with TWO BRUISED PATRONS.
 
 				 JACK (V.O.)
 	 Am I asleep... ?
+
+INT. AIRPLANE - NIGHT
 </pre>
