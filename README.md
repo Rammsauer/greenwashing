@@ -6196,4 +6196,5 @@ TVs show football.  Jack is seated with TWO BRUISED PATRONS.
 	 Is it true about fight club in Miami?
 
 				 BRUISED PATRON 12
+	 Is Mr. Durden building an army?
 </pre>
