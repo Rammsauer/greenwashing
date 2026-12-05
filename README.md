@@ -6204,4 +6204,6 @@ TVs show football.  Jack is seated with TWO BRUISED PATRONS.
 INT. AIRPLANE - NIGHT
 
 Jack sits awake.  Everyone around him is asleep.
+
+				 JACK (V.O.)
 </pre>
