@@ -6208,4 +6208,6 @@ Jack sits awake.  Everyone around him is asleep.
 				 JACK (V.O.)
 	 Have I slept?  I'm not sure if Tyler
 	 is my bad dream or if I'm Tyler's.
+
+EXT. MID-TOWN STREETS - DAY
 </pre>
