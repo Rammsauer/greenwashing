@@ -6206,4 +6206,5 @@ INT. AIRPLANE - NIGHT
 Jack sits awake.  Everyone around him is asleep.
 
 				 JACK (V.O.)
+	 Have I slept?  I'm not sure if Tyler
 </pre>
