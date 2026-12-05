@@ -6202,4 +6202,6 @@ TVs show football.  Jack is seated with TWO BRUISED PATRONS.
 	 Am I asleep... ?
 
 INT. AIRPLANE - NIGHT
+
+Jack sits awake.  Everyone around him is asleep.
 </pre>
