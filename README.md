@@ -6210,4 +6210,6 @@ Jack sits awake.  Everyone around him is asleep.
 	 is my bad dream or if I'm Tyler's.
 
 EXT. MID-TOWN STREETS - DAY
+
+Jack steps off the sidewalk, hailing a TAXI...
 </pre>
