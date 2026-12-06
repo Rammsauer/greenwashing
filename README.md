@@ -6212,4 +6212,6 @@ Jack sits awake.  Everyone around him is asleep.
 EXT. MID-TOWN STREETS - DAY
 
 Jack steps off the sidewalk, hailing a TAXI...
+
+EXT. CITY ALLEY - DAY
 </pre>
