@@ -6214,4 +6214,6 @@ EXT. MID-TOWN STREETS - DAY
 Jack steps off the sidewalk, hailing a TAXI...
 
 EXT. CITY ALLEY - DAY
+
+The alleyway's deserted.  Jack heaft to rusty CELLAR DOORS.
 </pre>
