@@ -6217,4 +6217,6 @@ EXT. CITY ALLEY - DAY
 
 The alleyway's deserted.  Jack heaft to rusty CELLAR DOORS.
 He opens the doors, looks around, heads down stairs...
+
+				 JACK (V.O.)
 </pre>
