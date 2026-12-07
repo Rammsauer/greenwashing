@@ -6219,4 +6219,5 @@ The alleyway's deserted.  Jack heaft to rusty CELLAR DOORS.
 He opens the doors, looks around, heads down stairs...
 
 				 JACK (V.O.)
+	 I was living in a state of perpetual
 </pre>
