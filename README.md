@@ -6225,4 +6225,5 @@ He opens the doors, looks around, heads down stairs...
 INT. DANK BASEMENT - CONTINUOUS
 
 Jack enters this dark basement, walks ahead in the dim
+light.  The place is damp and empty.  Jack stops, looks down.
 </pre>
