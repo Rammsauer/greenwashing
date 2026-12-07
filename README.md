@@ -6223,4 +6223,6 @@ He opens the doors, looks around, heads down stairs...
 	 deja vu.
 
 INT. DANK BASEMENT - CONTINUOUS
+
+Jack enters this dark basement, walks ahead in the dim
 </pre>
