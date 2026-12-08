@@ -6232,4 +6232,6 @@ light.  The place is damp and empty.  Jack stops, looks down.
 	 already been there.
 
 At his feet -- DRIED BLOOD on the concrete floor.
+
+INSERT - AERIAL VIEW - PHOENIX SKYLINE - DAY
 </pre>
