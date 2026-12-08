@@ -6230,4 +6230,6 @@ light.  The place is damp and empty.  Jack stops, looks down.
 				 JACK (V.O.)
 	 Everywhere I went, I felt I had
 	 already been there.
+
+At his feet -- DRIED BLOOD on the concrete floor.
 </pre>
