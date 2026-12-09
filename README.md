@@ -6236,4 +6236,6 @@ At his feet -- DRIED BLOOD on the concrete floor.
 INSERT - AERIAL VIEW - PHOENIX SKYLINE - DAY
 
 INT. ANOTHER BAR - DAY
+
+Jack walks in.  The place is empty.  He walks to a KITCHEN
 </pre>
