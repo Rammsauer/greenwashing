@@ -6239,4 +6239,5 @@ INT. ANOTHER BAR - DAY
 
 Jack walks in.  The place is empty.  He walks to a KITCHEN
 DOOR, opens it and peers in at... a GROUP of KITCHEN WORKERS
+solemnly stand in a circle, chanting...
 </pre>
