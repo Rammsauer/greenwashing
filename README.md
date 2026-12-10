@@ -6248,4 +6248,6 @@ solemnly stand in a circle, chanting...
 				 MAN'S VOICE (O.S.)
 		   (from behind Jack)
 	 Welcome back, sir.
+
+Jack whirls, startled -- facing the wounded BARTENDER, who
 </pre>
