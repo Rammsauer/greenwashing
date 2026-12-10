@@ -6247,4 +6247,5 @@ solemnly stand in a circle, chanting...
 
 				 MAN'S VOICE (O.S.)
 		   (from behind Jack)
+	 Welcome back, sir.
 </pre>
