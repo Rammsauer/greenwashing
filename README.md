@@ -6256,4 +6256,5 @@ wears a NECK BRACE, his nose a smashed eggplant.
 	 How have you been?
 
 				 JACK
+	 ... You know me?
 </pre>
