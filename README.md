@@ -6250,4 +6250,5 @@ solemnly stand in a circle, chanting...
 	 Welcome back, sir.
 
 Jack whirls, startled -- facing the wounded BARTENDER, who
+wears a NECK BRACE, his nose a smashed eggplant.
 </pre>
