@@ -6259,4 +6259,5 @@ wears a NECK BRACE, his nose a smashed eggplant.
 	 ... You know me?
 
 				 WOUNDED BARTENDER
+	 Is this a test, sir?
 </pre>
