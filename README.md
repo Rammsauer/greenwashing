@@ -6265,4 +6265,5 @@ wears a NECK BRACE, his nose a smashed eggplant.
 	 Yes... it's a test.
 
 				 WOUNDED BARTENDER
+	 You were in here last Thursday night.
 </pre>
