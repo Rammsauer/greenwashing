@@ -6262,4 +6262,5 @@ wears a NECK BRACE, his nose a smashed eggplant.
 	 Is this a test, sir?
 
 				 JACK
+	 Yes... it's a test.
 </pre>
