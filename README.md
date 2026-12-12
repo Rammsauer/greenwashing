@@ -6257,4 +6257,6 @@ wears a NECK BRACE, his nose a smashed eggplant.
 
 				 JACK
 	 ... You know me?
+
+				 WOUNDED BARTENDER
 </pre>
