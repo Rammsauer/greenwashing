@@ -6260,4 +6260,6 @@ wears a NECK BRACE, his nose a smashed eggplant.
 
 				 WOUNDED BARTENDER
 	 Is this a test, sir?
+
+				 JACK
 </pre>
