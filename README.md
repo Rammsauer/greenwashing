@@ -6271,4 +6271,5 @@ wears a NECK BRACE, his nose a smashed eggplant.
 	 What?
 
 				 WOUNDED BARTENDER
+	 You were standing right where you are
 </pre>
