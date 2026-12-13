@@ -6268,4 +6268,5 @@ wears a NECK BRACE, his nose a smashed eggplant.
 	 You were in here last Thursday night.
 
 				 JACK
+	 What?
 </pre>
