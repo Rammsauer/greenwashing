@@ -6273,4 +6273,5 @@ wears a NECK BRACE, his nose a smashed eggplant.
 				 WOUNDED BARTENDER
 	 You were standing right where you are
 	 now, asking how good our security is.
+	 It's tight as a drum.
 </pre>
