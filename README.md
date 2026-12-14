@@ -6280,4 +6280,6 @@ wears a NECK BRACE, his nose a smashed eggplant.
 
 				 WOUNDED BARTENDER
 	 Is this part of the test?
+
+Jack nods slowly.  The Bartender holds up his hand, shows
 </pre>
