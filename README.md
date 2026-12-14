@@ -6276,4 +6276,5 @@ wears a NECK BRACE, his nose a smashed eggplant.
 	 It's tight as a drum.
 
 				 JACK
+	 Who do you think I am?
 </pre>
