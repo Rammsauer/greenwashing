@@ -6286,4 +6286,5 @@ the KISS SCAR on the back of his hand...
 
 				 WOUNDED BARTENDER
 	 You're the one who did this to me.
+	 You're Mr. Durden, sir.  Tyler Durden.
 </pre>
