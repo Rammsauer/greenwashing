@@ -6289,4 +6289,5 @@ the KISS SCAR on the back of his hand...
 	 You're Mr. Durden, sir.  Tyler Durden.
 
 				 JACK (V.O.)
+	 Please return your seatbacks to their
 </pre>
