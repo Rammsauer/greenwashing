@@ -6282,4 +6282,5 @@ wears a NECK BRACE, his nose a smashed eggplant.
 	 Is this part of the test?
 
 Jack nods slowly.  The Bartender holds up his hand, shows
+the KISS SCAR on the back of his hand...
 </pre>
