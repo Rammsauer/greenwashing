@@ -6293,4 +6293,6 @@ the KISS SCAR on the back of his hand...
 	 full upright and locked position.
 
 INT. HOTEL ROOM - NIGHT
+
+Jack bursts inside, out of breath, runs to grab the phone,
 </pre>
