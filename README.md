@@ -6290,4 +6290,5 @@ the KISS SCAR on the back of his hand...
 
 				 JACK (V.O.)
 	 Please return your seatbacks to their
+	 full upright and locked position.
 </pre>
