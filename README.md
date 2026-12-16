@@ -6295,4 +6295,5 @@ the KISS SCAR on the back of his hand...
 INT. HOTEL ROOM - NIGHT
 
 Jack bursts inside, out of breath, runs to grab the phone,
+punches a number, doesn't bother to turn on the lamp.
 </pre>
