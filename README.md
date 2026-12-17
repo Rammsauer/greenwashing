@@ -6300,4 +6300,6 @@ punches a number, doesn't bother to turn on the lamp.
 INTERCUT WITH...
 
 INT. MARLA'S ROOM - SAME
+
+Marla answers.
 </pre>
