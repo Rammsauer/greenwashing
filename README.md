@@ -6298,4 +6298,6 @@ Jack bursts inside, out of breath, runs to grab the phone,
 punches a number, doesn't bother to turn on the lamp.
 
 INTERCUT WITH...
+
+INT. MARLA'S ROOM - SAME
 </pre>
