@@ -6311,4 +6311,5 @@ Marla answers.
 	 ever had sex?
 
 				 MARLA
+	 What kind of stupid question is
 </pre>
