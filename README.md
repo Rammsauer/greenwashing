@@ -6312,4 +6312,5 @@ Marla answers.
 
 				 MARLA
 	 What kind of stupid question is
+	 that?!
 </pre>
