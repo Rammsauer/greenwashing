@@ -6309,4 +6309,6 @@ Marla answers.
 				 JACK
 	 Marla, it's me.  Have we... have we
 	 ever had sex?
+
+				 MARLA
 </pre>
