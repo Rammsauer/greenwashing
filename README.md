@@ -6317,4 +6317,6 @@ Marla answers.
 				 JACK
 	 Because the answer's "yes" or because
 	 the answer's "no?"
+
+				 MARLA
 </pre>
