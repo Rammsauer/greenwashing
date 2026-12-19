@@ -6320,4 +6320,6 @@ Marla answers.
 
 				 MARLA
 	 Is this a trick?
+
+				 JACK
 </pre>
