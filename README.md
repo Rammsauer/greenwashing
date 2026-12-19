@@ -6315,4 +6315,5 @@ Marla answers.
 	 that?!
 
 				 JACK
+	 Because the answer's "yes" or because
 </pre>
