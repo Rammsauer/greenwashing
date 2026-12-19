@@ -6319,4 +6319,5 @@ Marla answers.
 	 the answer's "no?"
 
 				 MARLA
+	 Is this a trick?
 </pre>
