@@ -6326,4 +6326,5 @@ Marla answers.
 	 Christsake?!
 
 				 MARLA
+	 You mean, you want to know if I think
 </pre>
