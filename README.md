@@ -6322,4 +6322,5 @@ Marla answers.
 	 Is this a trick?
 
 				 JACK
+	 Will you just answer me, for
 </pre>
