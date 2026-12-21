@@ -6332,4 +6332,6 @@ Marla answers.
 
 				 JACK
 	 We did make love?
+
+				 MARLA
 </pre>
