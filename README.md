@@ -6331,4 +6331,5 @@ Marla answers.
 	 love?
 
 				 JACK
+	 We did make love?
 </pre>
