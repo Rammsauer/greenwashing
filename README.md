@@ -6346,4 +6346,6 @@ Marla answers.
 	 total asshole!  Is that a pretty
 	 accurate description of our
 	 relationship, Tyler?
+
+				 JACK (V.O.)
 </pre>
