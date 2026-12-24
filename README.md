@@ -6355,4 +6355,6 @@ Marla answers.
 
 				 MARLA
 	 What is wrong with you?
+
+				 JACK
 </pre>
