@@ -6372,4 +6372,6 @@ Marla answers.
 
 				 JACK
 	 Marla, no, wait...
+
+As Marla HANGS UP.  Jack stares at the receiver, dazed...
 </pre>
