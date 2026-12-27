@@ -6382,4 +6382,5 @@ As Marla HANGS UP.  Jack stares at the receiver, dazed...
 Jack spins, dropping the phone -- TYLER sits beside him.
 
 				 TYLER
+	 Four in Milwaukee.
 </pre>
