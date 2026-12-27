@@ -6380,4 +6380,6 @@ As Marla HANGS UP.  Jack stares at the receiver, dazed...
 	 now...
 
 Jack spins, dropping the phone -- TYLER sits beside him.
+
+				 TYLER
 </pre>
