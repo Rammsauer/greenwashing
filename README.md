@@ -6385,4 +6385,5 @@ Jack spins, dropping the phone -- TYLER sits beside him.
 	 Four in Milwaukee.
 
 				 JACK
+	 What's this all about, Tyler?
 </pre>
