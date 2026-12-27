@@ -6378,4 +6378,6 @@ As Marla HANGS UP.  Jack stares at the receiver, dazed...
 				 TYLER'S VOICE
 	 We've got six fight clubs in Chicago
 	 now...
+
+Jack spins, dropping the phone -- TYLER sits beside him.
 </pre>
