@@ -6390,4 +6390,6 @@ Jack spins, dropping the phone -- TYLER sits beside him.
 				 TYLER
 	 And, we're definitely filling a void
 	 in the rural South.
+
+				 JACK
 </pre>
