@@ -6386,4 +6386,6 @@ Jack spins, dropping the phone -- TYLER sits beside him.
 
 				 JACK
 	 What's this all about, Tyler?
+
+				 TYLER
 </pre>
