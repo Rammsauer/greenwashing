@@ -6392,4 +6392,5 @@ Jack spins, dropping the phone -- TYLER sits beside him.
 	 in the rural South.
 
 				 JACK
+	 Why do people think I'm you?
 </pre>
