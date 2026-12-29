@@ -6400,4 +6400,6 @@ Jack spins, dropping the phone -- TYLER sits beside him.
 
 				 JACK
 	 Why do people think I'm Tyler Durden?
+
+				 TYLER
 </pre>
