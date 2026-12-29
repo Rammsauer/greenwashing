@@ -6393,4 +6393,6 @@ Jack spins, dropping the phone -- TYLER sits beside him.
 
 				 JACK
 	 Why do people think I'm you?
+
+				 TYLER
 </pre>
