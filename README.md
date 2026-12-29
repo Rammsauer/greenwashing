@@ -6399,4 +6399,5 @@ Jack spins, dropping the phone -- TYLER sits beside him.
 	 to her about me.
 
 				 JACK
+	 Why do people think I'm Tyler Durden?
 </pre>
