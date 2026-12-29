@@ -6396,4 +6396,5 @@ Jack spins, dropping the phone -- TYLER sits beside him.
 
 				 TYLER
 	 You broke your promise.  You talked
+	 to her about me.
 </pre>
