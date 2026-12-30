@@ -6408,4 +6408,5 @@ Jack spins, dropping the phone -- TYLER sits beside him.
 	 Answer me, Tyler.
 
 				 TYLER
+	 Why do people think anything?
 </pre>
