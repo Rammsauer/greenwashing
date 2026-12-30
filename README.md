@@ -6406,4 +6406,6 @@ Jack spins, dropping the phone -- TYLER sits beside him.
 
 				 JACK
 	 Answer me, Tyler.
+
+				 TYLER
 </pre>
