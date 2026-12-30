@@ -6405,4 +6405,5 @@ Jack spins, dropping the phone -- TYLER sits beside him.
 	 Why did you do that?
 
 				 JACK
+	 Answer me, Tyler.
 </pre>
