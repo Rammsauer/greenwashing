@@ -6416,4 +6416,5 @@ Jack spins, dropping the phone -- TYLER sits beside him.
 Tyler shakes his head in disgust, extremely irritated.
 
 				 TYLER
+	 People think that you're me, because
 </pre>
