@@ -6414,4 +6414,6 @@ Jack spins, dropping the phone -- TYLER sits beside him.
 	 I don't know!  Tell me!
 
 Tyler shakes his head in disgust, extremely irritated.
+
+				 TYLER
 </pre>
