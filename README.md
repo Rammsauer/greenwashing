@@ -6411,4 +6411,5 @@ Jack spins, dropping the phone -- TYLER sits beside him.
 	 Why do people think anything?
 
 				 JACK
+	 I don't know!  Tell me!
 </pre>
