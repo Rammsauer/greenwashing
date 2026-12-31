@@ -6409,4 +6409,6 @@ Jack spins, dropping the phone -- TYLER sits beside him.
 
 				 TYLER
 	 Why do people think anything?
+
+				 JACK
 </pre>
