@@ -6421,4 +6421,5 @@ Tyler shakes his head in disgust, extremely irritated.
 	 body.
 
 				 JACK
+	 What... ?
 </pre>
