@@ -6422,4 +6422,6 @@ Tyler shakes his head in disgust, extremely irritated.
 
 				 JACK
 	 What... ?
+
+				 TYLER
 </pre>
