@@ -6425,4 +6425,6 @@ Tyler shakes his head in disgust, extremely irritated.
 
 				 TYLER
 	 Is this really news to you?
+
+				 JACK
 </pre>
