@@ -6430,4 +6430,5 @@ Tyler shakes his head in disgust, extremely irritated.
 	 What are you talking about... ?
 
 				 TYLER
+	 Sometimes I control it, and you
 </pre>
