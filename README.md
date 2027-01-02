@@ -6431,4 +6431,5 @@ Tyler shakes his head in disgust, extremely irritated.
 
 				 TYLER
 	 Sometimes I control it, and you
+	 imagine yourself watching me...
 </pre>
