@@ -6428,4 +6428,6 @@ Tyler shakes his head in disgust, extremely irritated.
 
 				 JACK
 	 What are you talking about... ?
+
+				 TYLER
 </pre>
